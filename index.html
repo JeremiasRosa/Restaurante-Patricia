@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pupusería Patricia - Restaurante de pupusas en Santa Ana"
+    />
+    <title>Menú | Combos</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">👋🏽 Pupusería Patricia Santa Ana</div>
+        <button class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#destinos">Te ofrecemos</a></li>
+          <li><a href="#cotizacion">Comentanos</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1>Descubre un sabor único en Santa Ana</h1>
+        <p>Combos personalizados de acuerdo a los gustos de las familias santanecas a los mejores precios</p>
+        <a href="#cotizacion" class="btn">Información</a>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="nosotros" id="nosotros">
+      <div class="container">
+        <h2>Quiénes Somos</h2>
+        <div class="nosotros-grid">
+          <div class="nosotros-img">👨🏼‍👩🏼‍👧🏻‍👦🏼</div>
+          <div class="nosotros-texto">
+            <p>
+              Somos Pupuseria Patricia, donde nuestro principal objetivo 
+              es brindar una atención de calidad a nuestros clientes, con 
+              productos de calidad en un entorno familiar, llenando los corazones 
+              de cada familia que nos visitan
+            </p>
+            <p>
+              Visitanos en: 📍 Santa Ana, 25 Calle Poniente entre 2da y 4ta Avenida Sur, 
+              Frente a Librería Karlitas  ¡Te esperamos! 🥰
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menus  -->
+    <section class="destinos" id="destinos">
+      <div class="container">
+        <h2>Nuestros Menus</h2>
+        <div class="destinos-grid">
+          <div class="destino-card">
+            <div class="destino-icon">Personal</div>
+            <h3>3 Pupusas revueltas</h3>
+            <p>Bebida fría o cliente</p>
+            <span class="precio">Por solo  $4.50</span>
+          </div>
+          <div class="destino-card">
+            <div class="destino-icon">Personal2</div>
+            <h3>3 Pupusas de queso lover</h3>
+            <p>Bebida fría o cliente</p>
+            <span class="precio">Por solo $5.00</span>
+          </div>
+          <div class="destino-card">
+            <div class="destino-icon">Personal3</div>
+            <h3>2 Pupusas de queso lover y 1 Pupusa de camaron</h3>
+            <p>Bebida fría o cliente</p>
+            <span class="precio">Por solo $6.00</span>
+          </div>
+          <div class="destino-card">
+            <div class="destino-icon">Familiar</div>
+            <h3>10 pupusas revuelvas</h3>
+            <p>Pichel de refresco del día</p>
+            <span class="precio">Desde $10.00</span>
+          </div>
+          <div class="destino-card">
+            <div class="destino-icon">Familiar2</div>
+            <h3>10 Pupusas revueltas y 5 de queso lover</h3>
+            <p>Pichel de refresco del día + 5 bebidas frias</p>
+            <span class="precio">Por solo $18.50</span>
+          </div>
+          <div class="destino-card">
+            <div class="destino-icon">Familiar3</div>
+            <h3>10 Pupusas revueltas y 5 de tu preferencia</h3>
+            <p>Pichel de refresco del día + 5 bebidas frias</p>
+            <span class="precio">Desde $20.00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section class="cotizacion" id="cotizacion">
+      <div class="container">
+        <h2>Tus comentarios cuentan, para mejorar</h2>
+        <form id="formCotizacion" novalidate>
+          <div class="form-group">
+            <label for="nombre">Nombre Completo *</label>
+            <input type="text" id="nombre" required />
+            <span class="error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" required />
+            <span class="error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="telefono">Teléfono *</label>
+            <input type="tel" id="telefono" placeholder="7XXX-XXXX" required />
+            <span class="error"></span>
+          </div>
+
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="destino"><h3>Reserva</h3></label>
+            </div>
+          </div>
+        
+
+
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="destino">Combo Personal - Familiar *</label>
+              <select id="destino" required>
+                <option value="">Seleccionar...</option>
+                <option value="guatemala">Personal</option>
+                <option value="honduras">Personal2</option>
+                <option value="nicaragua">Personal3</option>
+                <option value="costarica">Familiar</option>
+                <option value="panama">Familiar2</option>
+                <option value="belice">Familiar3</option>
+              </select>
+              <span class="error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="personas">Personas *</label>
+              <select id="personas" required>
+                <option value="">Seleccionar...</option>
+                <option value="1">1 persona</option>
+                <option value="2">2 personas</option>
+                <option value="3">3 personas</option>
+                <option value="4">4 personas</option>
+                <option value="5+">5 o más</option>
+              </select>
+              <span class="error"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fechaSalida">Fecha de visita *</label>
+              <input type="date" id="fechaSalida" required />
+              <span class="error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="fechaRegreso">Fecha probable de visita *</label>
+              <input type="date" id="fechaRegreso" required />
+              <span class="error"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="comentarios">Comentarios</label>
+            <textarea id="comentarios" rows="3" maxlength="300"></textarea>
+            <span class="char-count"><span id="charCount">0</span>/300</span>
+          </div>
+
+          <button type="submit" class="btn">Enviar Reservación</button>
+        </form>
+
+        <div id="mensajeExito" class="mensaje-exito">
+          ✓ ¡Reservación enviada! Nos contactaremos pronto.
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div>
+            <h3>Restaurante Pupusería Patricia</h3>
+            <p>Tu mejor opción para compartir en familia</p>
+          </div>
+          <div>
+            <h4>Contacto</h4>
+            <p>📍 Santa Ana, 25 Calle Poniente entre 2da y 4ta Avenida Sur, 
+              Frente a Librería Karlitas, Santa Ana, El Salvador, 503</p>
+            <p>📞 +503 2207 4836</p>
+            <p>✉️ https://www.facebook.com/pupuseriapatricia.santaana/</p>
+          </div>
+          <div>
+            <h4>Síguenos</h4>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">WhatsApp</a>
+          </div>
+        </div>
+        <p class="copyright">© 2026 Pupusería Patricia</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
